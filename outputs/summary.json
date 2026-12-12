@@ -1,0 +1,22 @@
+{
+  "wacc": 0.1032,
+  "per_share": {
+    "Bear": 231.9,
+    "Base": 292.5,
+    "Bull": 335.8
+  },
+  "prob_weighted": 288.2,
+  "price": 302.15,
+  "upside_pct": -4.6,
+  "tv_share_of_ev_base": 0.804,
+  "implied_exit_ev_ebitda_base": 12.6,
+  "monte_carlo": {
+    "p10": 241.8,
+    "median": 293.2,
+    "p90": 365.9,
+    "prob_above_price": 0.424
+  },
+  "reverse_dcf_growth_shift_pp": 0.84,
+  "sales_cagr_fy22_26_pct": 6.79,
+  "eps_cagr_fy22_26_pct": 7.48
+}
