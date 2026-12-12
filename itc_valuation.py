@@ -1,11 +1,4 @@
-"""ITC Limited - equity valuation model.
 
-FCFF DCF, WACC build-up, Bear/Base/Bull scenarios, WACC x g sensitivity,
-Monte Carlo simulation, reverse DCF and 5-year ratio analysis.
-
-Run:  python itc_valuation.py
-Money figures are INR crore unless stated. Revenue is NET of excise duty.
-"""
 import json
 from pathlib import Path
 
