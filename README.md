@@ -63,3 +63,12 @@ Colour code in Excel: blue = input, black = formula, green = cross-sheet link.
 ## Possible extensions
 
 Peer comps (HUL, Nestle India, Dabur, Godfrey Phillips), segment-wise sum-of-the-parts (cigarettes, FMCG, hotels, agri, paper), DuPont ROE analysis from the balance sheet, dividend discount model.
+
+## Author
+
+**Tushar Kumar** [LinkedIn](https://www.linkedin.com/in/tusharr-kumarr/)
+
+
+## License
+
+Released under the [MIT License](LICENSE).
