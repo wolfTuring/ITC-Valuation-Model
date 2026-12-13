@@ -65,8 +65,3 @@ Peer comps (HUL, Nestle India, Dabur, Godfrey Phillips), segment-wise sum-of-the
 ## Author
 
 **Tushar Kumar** [LinkedIn](https://www.linkedin.com/in/tusharr-kumarr/)
-
-
-## License
-
-Released under the [MIT License](LICENSE).
