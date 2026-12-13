@@ -50,8 +50,6 @@ python itc_valuation.py     # regenerates outputs/
 python build_excel.py       # regenerates the workbook (open in Excel to calculate)
 ```
 
-Colour code in Excel: blue = input, black = formula, green = cross-sheet link.
-
 ## Data sources and limitations
 
 - Historical figures and the capital structure come from the ITC one-page profile (Screener.in, Equitymaster, annual reports). Q2 FY27 results and share price come from press reports and exchange data (Business Standard, Geojit, Value Research, BusinessToday). **Re-verify against ITC's filings at itcportal.com before publishing.**
